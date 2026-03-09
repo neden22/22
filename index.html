@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Reddit Client</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Reddit Client</h1>
+
+<div class="container">
+
+<div id="subreddits"></div>
+
+<button id="addBtn">+</button>
+
+</div>
+<div id="modal" class="hidden">
+    <div class="modal-content">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h3>Add Subreddit</h3>
+            <button id="closeModalBtn" style="background: transparent; color: #555; font-size: 18px; padding: 0; transform: none; box-shadow: none;">✖</button>
+        </div>
+        <input id="subredditInput" placeholder="Enter subreddit">
+        <button id="submitSub">Add</button>
+    </div>
+</div>
+
+<div id="modal" class="hidden">
+
+<div class="modal-content">
+
+<h3>Add Subreddit</h3>
+
+<input id="subredditInput" placeholder="Enter subreddit">
+
+<button id="submitSub">Add</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
